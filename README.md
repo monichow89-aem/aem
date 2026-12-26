@@ -1,5 +1,7 @@
 # AEM Accordion
 
+[Download the AEM Accordion package](https://github.com/monichow89-aem/aem/raw/refs/heads/main/packages/aem-accordion-1.0.0.zip) for AEM Package Manager.
+
 A project-specific proxy for [Adobe Core Components Accordion v1](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/wcm-components/accordion). It inherits Adobe's authoring dialog, markup, keyboard support and panel behavior.
 
 ## Install on a development author
